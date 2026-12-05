@@ -1,0 +1,40 @@
+=== RUN   TestAcceptanceWholeIslandSleepFrameAndMembers
+    acceptance_test.go:59: DELIVERABLE sleep frame=3 members=[body-a body-b body-c]
+--- PASS: TestAcceptanceWholeIslandSleepFrameAndMembers (0.00s)
+=== RUN   TestAcceptanceWakePropagationPerFrameBudget
+    acceptance_test.go:91: setup sleep frame=2 members=[body-0 body-1 body-2 body-3 body-4]
+    acceptance_test.go:100: DELIVERABLE propagation frame=3 woken=[body-1 body-2] pending=1
+    acceptance_test.go:112: DELIVERABLE propagation frame=4 woken=[body-3 body-4] pending=0
+--- PASS: TestAcceptanceWakePropagationPerFrameBudget (0.00s)
+=== RUN   TestBudgetOnePropagatesOnePerFrame
+    acceptance_test.go:146: budget1 frame=2 woken=[n1] pending=1
+    acceptance_test.go:146: budget1 frame=3 woken=[n2] pending=1
+    acceptance_test.go:146: budget1 frame=4 woken=[n3] pending=0
+--- PASS: TestBudgetOnePropagatesOnePerFrame (0.00s)
+=== RUN   TestAcceptanceRemoveFromSleepingIsland
+    acceptance_test.go:174: DELIVERABLE after removal islands=[{MinID:rem-a Members:[rem-a] Sleeping:true} {MinID:rem-c Members:[rem-c] Sleeping:true}]
+--- PASS: TestAcceptanceRemoveFromSleepingIsland (0.00s)
+=== RUN   TestRemovePendingBodyClearsQueue
+--- PASS: TestRemovePendingBodyClearsQueue (0.00s)
+=== RUN   TestSnapshotMidPropagationRoundTrip
+--- PASS: TestSnapshotMidPropagationRoundTrip (0.00s)
+=== RUN   TestVelocityWakesSleepingBodyAndIntegrates
+    acceptance_test.go:313: velocity wake report={Frame:3 Woken:[v-a v-b] Moved:[v-a] Slept:[] Pending:0}
+--- PASS: TestVelocityWakesSleepingBodyAndIntegrates (0.00s)
+=== RUN   TestConcurrentAccessRace
+--- PASS: TestConcurrentAccessRace (0.01s)
+=== RUN   TestTwoIslandsSleepSameFrameSortedReport
+--- PASS: TestTwoIslandsSleepSameFrameSortedReport (0.00s)
+=== RUN   TestStarBudgetOrdering
+    extra_edge_test.go:46: star frame3 Woken=[center-m leaf-b] Pending=2
+    extra_edge_test.go:51: star frame4 Woken=[leaf-c leaf-d] Pending=0
+--- PASS: TestStarBudgetOrdering (0.00s)
+=== RUN   TestEmptySnapshotRoundTrip
+--- PASS: TestEmptySnapshotRoundTrip (0.00s)
+=== RUN   TestOnlyVelocityBodiesMoveAfterStrike
+    extra_edge_test.go:95: drift regression frame3 report={Frame:3 Woken:[m1] Moved:[m0] Slept:[] Pending:1}
+--- PASS: TestOnlyVelocityBodiesMoveAfterStrike (0.00s)
+=== RUN   TestBadSnapshotVariantsKeepState
+--- PASS: TestBadSnapshotVariantsKeepState (0.00s)
+PASS
+ok  	gsb/batch62-go-game-dev-07/.scratch	0.009s

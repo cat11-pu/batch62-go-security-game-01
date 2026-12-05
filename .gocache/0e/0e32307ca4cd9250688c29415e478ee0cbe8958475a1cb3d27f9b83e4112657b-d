@@ -1,0 +1,32 @@
+=== RUN   TestAddBodyValidatesAndRejectsDuplicates
+--- PASS: TestAddBodyValidatesAndRejectsDuplicates (0.00s)
+=== RUN   TestAddContactValidatesAndIsIdempotent
+--- PASS: TestAddContactValidatesAndIsIdempotent (0.00s)
+=== RUN   TestStepEnforcesFrameOrder
+--- PASS: TestStepEnforcesFrameOrder (0.00s)
+=== RUN   TestActiveBodiesIntegrateVelocity
+--- PASS: TestActiveBodiesIntegrateVelocity (0.00s)
+=== RUN   TestIslandSleepsAfterLowSpeedWindow
+--- PASS: TestIslandSleepsAfterLowSpeedWindow (0.00s)
+=== RUN   TestSpeedSpikeResetsIslandCounter
+--- PASS: TestSpeedSpikeResetsIslandCounter (0.00s)
+=== RUN   TestIsolatedBodySleepsAlone
+--- PASS: TestIsolatedBodySleepsAlone (0.00s)
+=== RUN   TestStrikeWakesWholeIsland
+--- PASS: TestStrikeWakesWholeIsland (0.00s)
+=== RUN   TestStrikeValidatesAndIgnoresActiveBody
+--- PASS: TestStrikeValidatesAndIgnoresActiveBody (0.00s)
+=== RUN   TestRemoveBodyDropsContacts
+--- PASS: TestRemoveBodyDropsContacts (0.00s)
+=== RUN   TestRemoveContactSplitsIslands
+--- PASS: TestRemoveContactSplitsIslands (0.00s)
+=== RUN   TestStatsAndIslandOrdering
+--- PASS: TestStatsAndIslandOrdering (0.00s)
+=== RUN   TestSnapshotRestorePreservesSleepState
+--- PASS: TestSnapshotRestorePreservesSleepState (0.00s)
+=== RUN   TestRestoreRejectsMalformedAndKeepsState
+--- PASS: TestRestoreRejectsMalformedAndKeepsState (0.00s)
+=== RUN   TestConcurrentStrikeWakesOnce
+--- PASS: TestConcurrentStrikeWakesOnce (0.00s)
+PASS
+ok  	gsb/batch62-go-game-dev-07/tests	0.003s
