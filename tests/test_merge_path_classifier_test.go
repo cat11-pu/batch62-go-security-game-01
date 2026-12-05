@@ -44,10 +44,10 @@ func TestParsePathRejectsMalformedPaths(t *testing.T) {
 func TestNormalizeSegmentNormalizesCaseAndEscapes(t *testing.T) {
 	c := newClassifier(8, 64)
 	cases := map[string]string{
-		"__PROTO__":         "__proto__",
-		`\u005f\u005fproto`: "__proto__",
-		" Constructor ":     "constructor",
-		`proto\x74ype`:      "prototype",
+		"__PROTO__":                     "__proto__",
+		`\u005f\u005fproto\u005f\u005f`: "__proto__",
+		" Constructor ":                 "constructor",
+		`proto\x74ype`:                  "prototype",
 	}
 	for raw, want := range cases {
 		if got := c.NormalizeSegment(raw); got != want {
