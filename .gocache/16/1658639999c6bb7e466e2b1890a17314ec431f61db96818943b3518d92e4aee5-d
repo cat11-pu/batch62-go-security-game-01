@@ -1,0 +1,11 @@
+=== RUN   TestZZNarrativeScenarios
+    zz_scratch_verify_test.go:43: SCENARIO1 atomic partial: DB count before=1 after=1 ok=true DBts=200 (want before=1 after=1 ts=200)
+    zz_scratch_verify_test.go:57: SCENARIO2 overlap verdict = {Allowed:false Reason:revoked Fingerprint:fp-dual} (want Allowed=false Reason=revoked)
+    zz_scratch_verify_test.go:77: SCENARIO3 dbx after removal reject: entries=[{revoked-cert fp-rev-1 cert}] ts=200 statsForbidden=1
+    zz_scratch_verify_test.go:82: SCENARIO3 judge of supposedly-deleted revoked cert = {Allowed:false Reason:revoked Fingerprint:fp-rev-1}
+    zz_scratch_verify_test.go:188: ALL SCRATCH SCENARIOS OK
+--- PASS: TestZZNarrativeScenarios (0.00s)
+=== RUN   TestZZScratchRestoreEmptyOnFresh
+--- PASS: TestZZScratchRestoreEmptyOnFresh (0.00s)
+PASS
+ok  	gsb/batch62-go-safety-sys-01	0.002s

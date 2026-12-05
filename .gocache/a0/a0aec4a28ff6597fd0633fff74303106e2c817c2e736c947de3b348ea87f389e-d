@@ -1,0 +1,32 @@
+=== RUN   TestInitializeEnrollsPKAndRejectsSecondInit
+--- PASS: TestInitializeEnrollsPKAndRejectsSecondInit (0.00s)
+=== RUN   TestApplyRequiresInitializationAndKnownVariable
+--- PASS: TestApplyRequiresInitializationAndKnownVariable (0.00s)
+=== RUN   TestApplyRejectsStaleTimestamp
+--- PASS: TestApplyRejectsStaleTimestamp (0.00s)
+=== RUN   TestApplyRequiresAuthorizedSigner
+--- PASS: TestApplyRequiresAuthorizedSigner (0.00s)
+=== RUN   TestEnrollKekRequiresDualSignature
+--- PASS: TestEnrollKekRequiresDualSignature (0.00s)
+=== RUN   TestApplyAppendsEntries
+--- PASS: TestApplyAppendsEntries (0.00s)
+=== RUN   TestApplyRejectsRemovalRequests
+--- PASS: TestApplyRejectsRemovalRequests (0.00s)
+=== RUN   TestApplyEnforcesEntryBudget
+--- PASS: TestApplyEnforcesEntryBudget (0.00s)
+=== RUN   TestApplyAtomicOnPartialFailure
+--- PASS: TestApplyAtomicOnPartialFailure (0.00s)
+=== RUN   TestJudgeAllowedAndUnknown
+--- PASS: TestJudgeAllowedAndUnknown (0.00s)
+=== RUN   TestApplyDbxAppendOnlyAcrossUpdates
+--- PASS: TestApplyDbxAppendOnlyAcrossUpdates (0.00s)
+=== RUN   TestApplyPkUpdateRequiresCurrentPkSignature
+--- PASS: TestApplyPkUpdateRequiresCurrentPkSignature (0.00s)
+=== RUN   TestConcurrentApplySameTimestampAppliesOnce
+--- PASS: TestConcurrentApplySameTimestampAppliesOnce (0.00s)
+=== RUN   TestSnapshotRestorePreservesState
+--- PASS: TestSnapshotRestorePreservesState (0.00s)
+=== RUN   TestRestoreRejectsMalformedPayload
+--- PASS: TestRestoreRejectsMalformedPayload (0.00s)
+PASS
+ok  	gsb/batch62-go-safety-sys-01/tests	0.003s
