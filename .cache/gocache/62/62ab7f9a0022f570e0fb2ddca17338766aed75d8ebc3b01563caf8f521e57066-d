@@ -1,0 +1,32 @@
+=== RUN   TestHandoverRepeatRecipientConclusions
+    document_canary_issuer_handover_test.go:73: REPEAT recipient=alice digest=sha256:doc-alpha-content-v1
+    document_canary_issuer_handover_test.go:74:   OLD canary=5974763cd9f426369df00063.d0c9781c47bfdbdc -> status=superseded state=superseded supersededBy=8f28136985cf4e24a7162fdc.9b731c1172364c6d
+    document_canary_issuer_handover_test.go:76:   NEW canary=8f28136985cf4e24a7162fdc.9b731c1172364c6d -> status=hit state=issued tick=1002
+--- PASS: TestHandoverRepeatRecipientConclusions (0.00s)
+=== RUN   TestHandoverTamperedCanaryMisses
+    document_canary_issuer_handover_test.go:119: TAMPER original canary=32377f796f9d8bb9ee4fefcc.9a53284c21671cca
+    document_canary_issuer_handover_test.go:125:   tail-truncated-4           candidate="32377f796f9d8bb9ee4fefcc.9a53284c2167" -> status=miss
+    document_canary_issuer_handover_test.go:125:   payload-truncated-2        candidate="32377f796f9d8bb9ee4fef.9a53284c21671cca" -> status=miss
+    document_canary_issuer_handover_test.go:125:   signature-stripped         candidate="32377f796f9d8bb9ee4fefcc" -> status=miss
+    document_canary_issuer_handover_test.go:125:   trailing-garbage           candidate="32377f796f9d8bb9ee4fefcc.9a53284c21671ccazz" -> status=miss
+    document_canary_issuer_handover_test.go:125:   uppercase-rewrite          candidate="32377F796F9D8BB9EE4FEFCC.9A53284C21671CCA" -> status=miss
+    document_canary_issuer_handover_test.go:125:   crafted-shape-bad-mac      candidate="aaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbb" -> status=miss
+    document_canary_issuer_handover_test.go:125:   payload-char-rewritten     candidate="a2377f796f9d8bb9ee4fefcc.9a53284c21671cca" -> status=miss
+    document_canary_issuer_handover_test.go:125:   signature-char-rewritten   candidate="32377f796f9d8bb9ee4fefcc.aa53284c21671cca" -> status=miss
+--- PASS: TestHandoverTamperedCanaryMisses (0.00s)
+=== RUN   TestHandoverRevokedSnapshotRestore
+    document_canary_issuer_handover_test.go:179: SNAPSHOT bytes=1111
+    document_canary_issuer_handover_test.go:199: RESTORED revoked canary=955dc337d7ffd9be469f9028.885862d5ff16f878 -> status=revoked state=revoked recipient=alice
+    document_canary_issuer_handover_test.go:201: RESTORED superseded canary=ca85f9ccda589cba2f49f794.b89cfd5b9704c5e3 -> status=superseded
+    document_canary_issuer_handover_test.go:202: RESTORED distributed bob canary=af92f07f3ff951dda8494560.43ecbfd0b54a1107 -> status=hit state=distributed
+    document_canary_issuer_handover_test.go:226: POST-RESTORE new alice canary=99a268e1ffd1d4b9f4c776fa.4efc163dba20ab4f -> status=hit
+--- PASS: TestHandoverRevokedSnapshotRestore (0.00s)
+=== RUN   TestHandoverDeterministicDerivation
+--- PASS: TestHandoverDeterministicDerivation (0.00s)
+=== RUN   TestHandoverConcurrentSameRecipientChain
+    document_canary_issuer_handover_test.go:343: CONCURRENT chain: 32 unique canaries, 1 hit, 31 superseded
+--- PASS: TestHandoverConcurrentSameRecipientChain (0.00s)
+=== RUN   TestHandoverConfigAndErrorBoundaries
+--- PASS: TestHandoverConfigAndErrorBoundaries (0.00s)
+PASS
+ok  	gsb/batch62-go-safety-other-02	0.005s

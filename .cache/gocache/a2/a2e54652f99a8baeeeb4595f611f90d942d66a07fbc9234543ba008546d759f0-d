@@ -1,0 +1,32 @@
+=== RUN   TestRegisterDocumentValidates
+--- PASS: TestRegisterDocumentValidates (0.00s)
+=== RUN   TestRegisterDocumentBudget
+--- PASS: TestRegisterDocumentBudget (0.00s)
+=== RUN   TestIssueRequiresKeyAndDocument
+--- PASS: TestIssueRequiresKeyAndDocument (0.00s)
+=== RUN   TestIssueDerivesDistinctCanaries
+--- PASS: TestIssueDerivesDistinctCanaries (0.00s)
+=== RUN   TestVerifyHit
+--- PASS: TestVerifyHit (0.00s)
+=== RUN   TestMarkDistributed
+--- PASS: TestMarkDistributed (0.00s)
+=== RUN   TestMarkDistributedRejectsInvalidState
+--- PASS: TestMarkDistributedRejectsInvalidState (0.00s)
+=== RUN   TestRevokeKeepsRecord
+--- PASS: TestRevokeKeepsRecord (0.00s)
+=== RUN   TestSecondRevokeRejected
+--- PASS: TestSecondRevokeRejected (0.00s)
+=== RUN   TestVerifyUnknownCanaryMisses
+--- PASS: TestVerifyUnknownCanaryMisses (0.00s)
+=== RUN   TestReissueAfterRevokeKeepsOldRevoked
+--- PASS: TestReissueAfterRevokeKeepsOldRevoked (0.00s)
+=== RUN   TestStatsAndReset
+--- PASS: TestStatsAndReset (0.00s)
+=== RUN   TestSnapshotRestorePreservesState
+--- PASS: TestSnapshotRestorePreservesState (0.00s)
+=== RUN   TestConcurrentIssueProducesUniqueCanaries
+--- PASS: TestConcurrentIssueProducesUniqueCanaries (0.00s)
+=== RUN   TestConfigAndCanaryBudget
+--- PASS: TestConfigAndCanaryBudget (0.00s)
+PASS
+ok  	gsb/batch62-go-safety-other-02/tests	0.005s
