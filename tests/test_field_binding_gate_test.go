@@ -300,7 +300,9 @@ func TestConcurrentBindsAreAtomic(t *testing.T) {
 	wg.Wait()
 	close(errs)
 	for err := range errs {
-		t.Fatalf("concurrent Bind error = %v, want nil", err)
+		if err != nil {
+			t.Fatalf("concurrent Bind error = %v, want nil", err)
+		}
 	}
 	slot, ok := g.GetField("slot")
 	tree, isMap := slot.(map[string]any)
